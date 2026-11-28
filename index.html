@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Admission Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a4f8b;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: gray;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #1a4f8b;
+            border-bottom: 2px solid #1a4f8b;
+            padding-bottom: 8px;
+            margin-top: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .row .form-group {
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .gender {
+            display: flex;
+            gap: 20px;
+        }
+
+        .gender label {
+            font-weight: normal;
+        }
+
+        .gender input {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .checkbox {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .checkbox input {
+            width: auto;
+        }
+
+        button {
+            width: 100%;
+            background-color: #1a4f8b;
+            color: white;
+            border: none;
+            padding: 14px;
+            margin-top: 20px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #123b69;
+        }
+
+        @media (max-width: 600px) {
+            .row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>College Admission Form</h1>
+    <p class="subtitle">Please fill in all the required details</p>
+
+    <form id="admissionForm">
+
+        <!-- Personal Details -->
+        <h2>Personal Details</h2>
+
+        <div class="row">
+
+            <div class="form-group">
+                <label>First Name *</label>
+                <input type="text" name="firstName"
+                       placeholder="Enter first name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Last Name *</label>
+                <input type="text" name="lastName"
+                       placeholder="Enter last name" required>
+            </div>
+
+        </div>
+
+        <div class="row">
+
+            <div class="form-group">
+                <label>Date of Birth *</label>
+                <input type="date" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender *</label>
+
+                <select name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+        </div>
+
+
+        <!-- Contact Details -->
+        <h2>Contact Details</h2>
+
+        <div class="row">
+
+            <div class="form-group">
+                <label>Mobile Number *</label>
+                <input type="tel" name="mobile"
+                       placeholder="Enter mobile number"
+                       pattern="[0-9]{10}"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" name="email"
+                       placeholder="example@email.com"
+                       required>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label>Address *</label>
+            <textarea name="address"
+                      rows="4"
+                      placeholder="Enter your complete address"
+                      required></textarea>
+        </div>
+
+
+        <!-- Academic Details -->
+        <h2>Academic Details</h2>
+
+        <div class="row">
+
+            <div class="form-group">
+                <label>10th Percentage *</label>
+                <input type="number"
+                       name="class10"
+                       placeholder="Enter percentage"
+                       min="0"
+                       max="100"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label>12th Percentage *</label>
+                <input type="number"
+                       name="class12"
+                       placeholder="Enter percentage"
+                       min="0"
+                       max="100"
+                       required>
+            </div>
+
+        </div>
+
+
+        <!-- Course Details -->
+        <h2>Course Details</h2>
+
+        <div class="form-group">
+            <label>Select Course *</label>
+
+            <select name="course" required>
+                <option value="">-- Select Course --</option>
+                <option>B.Tech Computer Science</option>
+                <option>B.Tech AI & Machine Learning</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>BA</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Preferred Branch / Specialization</label>
+
+            <select name="branch">
+                <option value="">Select Branch</option>
+                <option>Computer Science</option>
+                <option>Artificial Intelligence</option>
+                <option>Machine Learning</option>
+                <option>Data Science</option>
+                <option>Information Technology</option>
+            </select>
+        </div>
+
+
+        <!-- Parent Details -->
+        <h2>Parent / Guardian Details</h2>
+
+        <div class="row">
+
+            <div class="form-group">
+                <label>Father's / Guardian's Name *</label>
+                <input type="text"
+                       name="guardianName"
+                       placeholder="Enter name"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label>Parent Mobile Number *</label>
+                <input type="tel"
+                       name="parentMobile"
+                       placeholder="Enter mobile number"
+                       pattern="[0-9]{10}"
+                       required>
+            </div>
+
+        </div>
+
+
+        <!-- Declaration -->
+        <div class="checkbox">
+            <input type="checkbox" id="declaration" required>
+
+            <label for="declaration">
+                I confirm that all the information provided above is correct.
+            </label>
+        </div>
+
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Admission Form</button>
+
+    </form>
+
+</div>
+
+
+<script>
+
+    document.getElementById("admissionForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            alert(
+                "Admission Form Submitted Successfully!\n\n" +
+                "Thank you for applying."
+            );
+
+            this.reset();
+        });
+
+</script>
+
+</body>
+</html>

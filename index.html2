@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Admission Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1d4ed8;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            color: #1d4ed8;
+            border-bottom: 2px solid #1d4ed8;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .field {
+            flex: 1;
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #bbb;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+        }
+
+        textarea {
+            height: 90px;
+            resize: vertical;
+        }
+
+        .gender {
+            display: flex;
+            gap: 20px;
+            padding-top: 8px;
+        }
+
+        .gender label {
+            font-weight: normal;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit {
+            background: #2563eb;
+            color: white;
+        }
+
+        .submit:hover {
+            background: #1d4ed8;
+        }
+
+        .reset {
+            background: #e5e7eb;
+            color: #333;
+        }
+
+        .reset:hover {
+            background: #d1d5db;
+        }
+
+        .required {
+            color: red;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>College Admission Form</h1>
+        <p class="subtitle">Please fill in the details carefully</p>
+
+        <form>
+
+            <h3 class="section-title">Personal Information</h3>
+
+            <div class="row">
+                <div class="field">
+                    <label>Student Name <span class="required">*</span></label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="field">
+                    <label>Date of Birth <span class="required">*</span></label>
+                    <input type="date" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label>Father's Name <span class="required">*</span></label>
+                    <input type="text" placeholder="Enter father's name" required>
+                </div>
+
+                <div class="field">
+                    <label>Mother's Name</label>
+                    <input type="text" placeholder="Enter mother's name">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Gender <span class="required">*</span></label>
+
+                <div class="gender">
+                    <label>
+                        <input type="radio" name="gender" value="Male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Other">
+                        Other
+                    </label>
+                </div>
+            </div>
+
+            <h3 class="section-title">Contact Information</h3>
+
+            <div class="row">
+                <div class="field">
+                    <label>Email <span class="required">*</span></label>
+                    <input type="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="field">
+                    <label>Mobile Number <span class="required">*</span></label>
+                    <input type="tel" placeholder="Enter mobile number" required>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Address <span class="required">*</span></label>
+                <textarea placeholder="Enter your complete address" required></textarea>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label>City</label>
+                    <input type="text" placeholder="Enter city">
+                </div>
+
+                <div class="field">
+                    <label>State</label>
+                    <select>
+                        <option>Select State</option>
+                        <option>Delhi</option>
+                        <option>Rajasthan</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Haryana</option>
+                        <option>Punjab</option>
+                        <option>Maharashtra</option>
+                        <option>Gujarat</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <h3 class="section-title">Academic Information</h3>
+
+            <div class="row">
+                <div class="field">
+                    <label>10th Percentage</label>
+                    <input type="number" placeholder="Example: 85" min="0" max="100">
+                </div>
+
+                <div class="field">
+                    <label>12th Percentage</label>
+                    <input type="number" placeholder="Example: 80" min="0" max="100">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Select Course <span class="required">*</span></label>
+
+                <select required>
+                    <option value="">-- Select Course --</option>
+                    <option>B.Tech Computer Science</option>
+                    <option>B.Tech Artificial Intelligence</option>
+                    <option>B.Tech Electronics</option>
+                    <option>BCA</option>
+                    <option>BBA</option>
+                    <option>B.Sc Computer Science</option>
+                    <option>MCA</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Upload Photograph</label>
+                <input type="file" accept="image/*">
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="submit">
+                    Submit Application
+                </button>
+
+                <button type="reset" class="reset">
+                    Reset Form
+                </button>
+                <button type="button" onclick="alert('button clicked!')"</button>click me!</button>
+            </div>
+
+        </form>
+    <script src"script.js"></script>
+    </div>
+
+</body>
+</html>
