@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0667b1;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+h6 {
+    text-align: center;
+    color: #502c4b;
+}
+ol {
+    text-align: centre;
+    colour: #0ed626
+}
+ul {
+    text-align: centre;
+    colour: #e70c29
+}
